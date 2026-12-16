@@ -10,10 +10,14 @@ int main(){
         return 1;
     }
 
+    int count_lines = 0;
+
     std::string line;
     while(std::getline(in,line)) {
-        std::cout << line << std::endl;
+        count_lines +=1;
     }
+
+    std::cout << "Number of lines: " << count_lines << std::endl;
 
     return 0;
 }
